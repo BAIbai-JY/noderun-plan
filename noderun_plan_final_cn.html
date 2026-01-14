@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NodeRun 预热推广计划</title>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap' );
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", "Helvetica Neue", Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #19102E; /* 深紫色背景 */
+            color: #E0E0E0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            padding: 40px 20px;
+            box-sizing: border-box;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            font-weight: 700;
+            color: #FFFFFF;
+            margin: 0 0 10px 0;
+            letter-spacing: -1px;
+        }
+
+        .header .subtitle {
+            font-size: 1.25rem;
+            color: #bca8e0; /* 淡紫色副标题 */
+            max-width: 600px;
+            margin: 0 auto;
+        }
+
+        .timeline {
+            position: relative;
+            padding: 20px 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 20px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: rgba(255, 255, 255, 0.1);
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 50px;
+            padding-left: 60px;
+        }
+
+        .timeline-item::before {
+            content: attr(data-day);
+            position: absolute;
+            left: -10px;
+            top: -5px;
+            width: 60px;
+            height: 60px;
+            background-color: #2c204d; /* 较深的紫色 */
+            border: 2px solid rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            font-weight: 600;
+            font-size: 0.75rem;
+            color: #FFFFFF;
+            text-align: center;
+            line-height: 1.2;
+        }
+        
+        .timeline-item::before span {
+            font-size: 1.2rem;
+            font-weight: 700;
+        }
+
+        .card {
+            background: #2c204d; /* 较深的紫色 */
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            padding: 25px;
+            position: relative;
+        }
+
+        .card h3 {
+            margin: 0 0 10px 0;
+            font-size: 1.25rem;
+            color: #FFFFFF;
+        }
+        
+        .card .goal {
+            font-size: 0.9rem;
+            color: #bca8e0; /* 淡紫色 */
+            margin-bottom: 20px;
+        }
+
+        .card blockquote {
+            background: rgba(0, 0, 0, 0.2);
+            border-left: 3px solid #9b59b6; /* 紫色边框 */
+            padding: 15px;
+            margin: 0 0 20px 0;
+            font-style: normal;
+            color: #E0E0E0;
+            border-radius: 0 8px 8px 0;
+        }
+        
+        .card .visual-idea {
+            background: rgba(155, 89, 182, 0.1); /* 紫色背景 */
+            border: 1px solid rgba(155, 89, 182, 0.3); /* 紫色边框 */
+            padding: 15px;
+            border-radius: 8px;
+        }
+        
+        .visual-idea strong {
+            color: #c082e0; /* 亮紫色 */
+            display: block;
+            margin-bottom: 8px;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 60px;
+            font-size: 0.9rem;
+            color: #8A94A7;
+        }
+
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header class="header">
+            <h1>NodeRun 预热推广计划</h1>
+            <p class="subtitle">为期7天的 Twitter 营销活动，旨在建立初步品牌认知并推动早期用户注册。</p>
+        </header>
+
+        <main class="timeline">
+            <div class="timeline-item" data-day="第 <span>1</span> 天">
+                <div class="card">
+                    <h3>悬念：激发好奇心</h3>
+                    <p class="goal"><strong>目标：</strong> 抓住硬件发烧友的痛点，引发其对“闲置PC”问题的关注。</p>
+                    <blockquote>你的 RTX 4090 每天有20个小时都在闲置。如果它能在你睡觉时为自己回本，会怎样？我们正在为此而努力。 #被动收入 #AI #Noderun</blockquote>
+                    <div class="visual-idea">
+                        <strong>视觉创意:</strong> 在一个暗光机箱中，高端显卡仅有RGB灯光在闪烁，营造一种“潜力未被发掘”的神秘感。
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-day="第 <span>2</span> 天">
+                <div class="card">
+                    <h3>揭晓：介绍 NodeRun</h3>
+                    <p class="goal"><strong>目标：</strong> 清晰、简洁地定义 NodeRun 是什么及其核心价值主张。</p>
+                    <blockquote>什么是 NodeRun？我们帮你：  
+1. 利用你闲置的电脑赚取被动收入。  
+2. 安全地。  
+  
+就这么简单。 #Noderun #赚钱</blockquote>
+                    <div class="visual-idea">
+                        <strong>视觉创意:</strong> 一张极简的图卡，展示公式：💻 + NodeRun Logo = 💰。简单、直接、易懂。
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-day="第 <span>3</span> 天">
+                <div class="card">
+                    <h3>基石：绝对安全</h3>
+                    <p class="goal"><strong>目标：</strong> 用简单的比喻解释我们的核心技术，解决用户最关心的安全问题。</p>
+                    <blockquote>我们如何保证安全？NodeRun 上的每个AI任务都在一个“数字保险箱”（Docker沙箱）内运行。它看不到你的文件，也无法访问你的系统。任务完成，保险箱便会自我销毁。💥 #安全 #Docker #Noderun</blockquote>
+                    <div class="visual-idea">
+                        <strong>视觉创意 (关键GIF):</strong> 一个循环动画：📦 (任务) → 🔒 (沙箱出现) → ✨ (内部处理) → 💨 (沙箱消失)。
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-day="第 <span>4</span> 天">
+                <div class="card">
+                    <h3>优势：极致高效</h3>
+                    <p class="goal"><strong>目标：</strong> 展示我们的技术优势（速度），并将其与用户利益（更多收益）直接挂钩。</p>
+                    <blockquote>更快的速度 = 更多的任务 = 更多的 💰。  
+  
+我们的即时启动技术，意味着你的电脑每小时能处理更多任务，从而最大化你的收益。不仅要赚钱，更要赚得快。 #收益 #性能 #Noderun</blockquote>
+                    <div class="visual-idea">
+                        <strong>视觉创意:</strong> 一张简洁的图表，展示一个由金币符号($)组成的、陡峭向上的增长曲线，代表收益的快速增长。
+                    </div>
+                </div>
+            </div>
+            
+            <div class="timeline-item" data-day="第 <span>5</span> 天">
+                <div class="card">
+                    <h3>专业：建立信任</h3>
+                    <p class="goal"><strong>目标：</strong> 通过发布白皮书，吸引深度用户并建立技术权威性。</p>
+                    <blockquote>致我们社群中的技术爱好者：NodeRun 白皮书现已发布。深入了解我们的架构，从 Docker 沙箱到执行证明系统。这就是我们如何为 AI 构建可信执行层。 [白皮书链接] #AI基础设施</blockquote>
+                    <div class="visual-idea">
+                        <strong>视觉创意:</strong> 一张设计精良、具有科技感的白皮书封面模型图。
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-day="第 <span>6</span> 天">
+                <div class="card">
+                    <h3>社群：促进互动</h3>
+                    <p class="goal"><strong>目标：</strong> 通过发起投票，提升用户参与感并收集宝贵的早期反馈。</p>
+                    <blockquote>在为AI任务共享你的PC算力时，你最关心的问题是？ (帮助我们构建更好的NodeRun！)  
+  
+A) 安全与隐私  
+B) 对电脑性能的影响  
+C) 电费成本  
+D) 收益潜力</blockquote>
+                    <div class="visual-idea">
+                        <strong>视觉创意:</strong> 直接使用 Twitter 的原生投票功能，以获得最佳的互动效果。
+                    </div>
+                </div>
+            </div>
+
+            <div class="timeline-item" data-day="第 <span>7</span> 天">
+                <div class="card">
+                    <h3>行动：转化用户</h3>
+                    <p class="goal"><strong>目标：</strong> 将前期积累的关注度，转化为可触达的潜在用户。</p>
+                    <blockquote>准备好让你闲置的电脑变成一台赚钱机器了吗？NodeRun 网络的首批席位有限。立即加入我们的等待列表，获取早期访问资格，成为创始节点之一。 [内测申请链接] #早期访问 #加入我们</blockquote>
+                    <div class="visual-idea">
+                        <strong>视觉创意:</strong> 一张引人注目的“加入等待列表”图卡，用“席位有限”等字眼突出稀缺感。
+                    </div>
+                </div>
+            </div>
+        </main>
+
+        <footer class="footer">
+            <p>此计划旨在统一团队目标，启动 NodeRun 预热推广活动。</p>
+        </footer>
+    </div>
+
+</body>
+</html>
